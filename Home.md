@@ -2,7 +2,9 @@
 We are going to develop of a Smart Watch which displays time and alarms. Alarms are set through QR codes read by the SEN_35632 code reader. The device will have buttons for page and menu navigation. A GPS diaplay will be add as an additional feature of the watch. This will be spread bench hardware only.
 We want to explore different hardware modules, develop application code, and kernel driver code. Also, we want to make a base project to develop a watch which does not connect to any cloud server or cloud service.
 
-![alt text](FinalProjectBlockDiagram.drawio.png)
+
+<img width="641" height="1290" alt="image" src="https://github.com/user-attachments/assets/a8fe868f-03d6-4a1c-b593-a179fb45e635" />
+
 # Target Build System
 using buildroot.
 
