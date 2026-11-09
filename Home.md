@@ -39,6 +39,10 @@ Use the buildroot build scripts
 ### Content covered in class but not included in assignments:  
 - Blocking code in the kernel waiting on hardware device
 - Clock Real Time
+- Buildroot build scripts for out of tree builds.
+    - Useful to build different Buildroot configurations from the same source tree.
+    - Multiple .config files and targets can be maintained concurrently.
+    - Shared cache across builds.
 
 # Shared Material
 N/A no shared Material
