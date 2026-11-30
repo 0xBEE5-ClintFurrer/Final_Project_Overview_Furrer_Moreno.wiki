@@ -77,3 +77,7 @@ Ruben Moreno - Team Contributor
 
 # Schedule Page
 https://github.com/users/rumo3998/projects/2/views/1?groupedBy%5BcolumnId%5D=436438420
+
+# Future Work
+Develop a QEMU (mock backend) for the physical BeagleBone Black (hardware backend) to assist with faster application code development time. 
+
